@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>HairCare Hub</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Segoe UI, sans-serif;
+    background: #f8f9fa;
+}
+
+/* NAVBAR */
+.navbar {
+    background: white;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-brand {
+    font-size: 28px;
+    font-weight: bold;
+    color: #198754 !important;
+}
+
+.nav-link {
+    font-weight: 600;
+    margin-left: 10px;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background:
+        linear-gradient(rgba(0, 0, 0, .55), rgba(0, 0, 0, .55)),
+        url('https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1600&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.hero h1 {
+    font-size: 55px;
+    font-weight: bold;
+}
+
+.hero p {
+    font-size: 18px;
+    max-width: 700px;
+    margin: auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    margin-bottom: 40px;
+    color: #198754;
+}
+
+/* CARDS */
+.card {
+    border: none;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+/* FEATURE BOX */
+.feature-box {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    height: 100%;
+}
+
+/* FOOTER */
+footer {
+    background-color: black;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    .footer-links ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li{
+    list-style: none;
+}
+}
+</style>
+
+</head>
+
+<body>
+
+
+
+        
+          <nav class="navbar navbar-expand-lg navbar-light bg-white shadow">
+
+  <a class="navbar-brand fw-bold text-success" href="index.html">
+    🌿 HairCare Hub
+  </a>
+
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="menu">
+
+    <ul class="navbar-nav ms-auto">
+
+      <li class="nav-item">
+        <a class="nav-link" href="index.html">Home</a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="about us.html">About Us</a>
+      </li>
+
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+          Categories
+        </a>
+
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="treatments-Remedies.html">Treatments & Remedies</a></li>
+          <li><a class="dropdown-item" href="home equipments.html">Home Equipments</a></li>
+          <li><a class="dropdown-item" href="hair-care-products-equipments-uses.html">Hair Care Products & Equipments Uses</a></li>
+          <li><a class="dropdown-item" href="companies-equipments-comparisons.html">Companies-Equipments-Comparasions</a></li>
+          <li><a class="dropdown-item" href="gallery section.html">Gallery Section</a></li>
+          <li><a class="dropdown-item" href="developments.html">Developments</a></li>
+        </ul>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="index.html#bestselling">Best Selling Products</a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="index.html#customerreviews">Customer Reviews</a>
+      </li>
+
+    </ul>
+
+  </div>
+
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div class="container">
+
+<h1>Your Complete Hair Care Solution</h1>
+
+<p class="mt-3">
+Healthy, strong and beautiful hair builds confidence.
+HairCare Hub gives complete guidance, treatments and product info.
+</p>
+
+<button class="btn btn-success btn-lg mt-4">Explore More</button>
+
+</div>
+</section>
+
+<!-- TREATMENTS -->
+<section class="py-5 bg-light" id="treatments">
+<div class="container">
+
+<h2 class="section-title">Treatments</h2>
+
+<div class="row g-4">
+
+<div class="col-md-3">
+<div class="card">
+<img src="./assets/pic 10.jpg">
+<div class="card-body">
+<h5>Hair Loss</h5>
+<p>Reduce hair fall and strengthen roots.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="card">
+<img src="./assets/pic 8.jpg">
+<div class="card-body">
+<h5>Hair Growth</h5>
+<p>Promote healthy growth.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="card">
+<img src="./assets/pic 9.jpg">
+<div class="card-body">
+<h5>Graying Hair</h5>
+<p>Care for premature graying.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-3">
+<div class="card">
+<img src="./assets/pic 7.jpg">
+<div class="card-body">
+<h5>Baldness</h5>
+<p>Understand causes & treatment.</p>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="py-5" id="products">
+<div class="container">
+
+<h2 class="section-title">Popular Products</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4"><div class="feature-box">Shampoo</div></div>
+<div class="col-md-4"><div class="feature-box">Conditioner</div></div>
+<div class="col-md-4"><div class="feature-box">Serum</div></div>
+<div class="col-md-4"><div class="feature-box">Hair Oil</div></div>
+<div class="col-md-4"><div class="feature-box">Hair Mask</div></div>
+<div class="col-md-4"><div class="feature-box">Hair Cream</div></div>
+
+</div>
+
+</div>
+</section>
+
+<!-- BEST SELLING -->
+<section class="py-5 bg-light" id="bestselling">
+<div class="container">
+
+<h2 class="section-title">Best Selling Products</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card">
+<img src="./assets/pic 4.jpg">
+<div class="card-body">
+<h5>Shampoo</h5>
+<h6>Reduce spilt ends.</h6>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card">
+<img src="./assets/pic 6.jpg">
+<div class="card-body">
+<h5>Hair Serum</h5>
+<h6>Best at making hairs shiny.</h6>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card">
+<img src="./assets/pic 5.jpg">
+<div class="card-body">
+<h5>Hair Oil</h5>
+<h6>Best for your dry hairs.</h6>
+</div>
+</div>
+</div>
+
+</div>
+
+</div>
+</section>
+
+<!-- CUSTOMER REVIEWS -->
+<section class="py-5" id="customerreviews">
+<div class="container">
+
+<h2 class="section-title">Customer Reviews</h2>
+
+<div class="row g-4">
+
+<div class="col-md-4"><div class="feature-box">
+<h5>Sarah Khan</h5>
+⭐⭐⭐⭐⭐
+<p>HairCare Hub helped reduce hair fall and i must say you all should try their products.</p>
+</div></div>
+
+<div class="col-md-4"><div class="feature-box">
+<h5>Amna Ali</h5>
+⭐⭐⭐⭐⭐
+<p>Very informative website and your hair texture will become very soft.</p>
+</div></div>
+
+<div class="col-md-4"><div class="feature-box">
+<h5>Fatima Noor</h5>
+⭐⭐⭐⭐⭐
+<p>Hair became smooth and shiny and now i never buy another products.</p>
+</div></div>
+
+<div class="col-md-4"><div class="feature-box">
+<h5>Saira Sami</h5>
+⭐⭐⭐⭐⭐
+<p>Their products are so good and their quality,quantity are best.</p>
+</div></div>
+
+<div class="col-md-4"><div class="feature-box">
+<h5>Miraal Affan</h5>
+⭐⭐⭐⭐⭐
+<p>The best thing of their website is that they provide all kinds of products local and branded too.</p>
+</div></div>
+
+<div class="col-md-4"><div class="feature-box">
+<h5>Mahnoor Khan</h5>
+⭐⭐⭐⭐⭐
+<p>The product makes my frizzy,oily and dry hair smooth,shiny and frizz free.</p>
+</div></div>
+
+
+
+
+
+</div>
+
+</div>
+</section>
+
+
+
+
+
+
+
+
+
+
+</header>
+
+
+
+
+
+
+
+
+
+<!-- FOOTER -->
+<footer>
+<h4>🌿 HairCare Hub</h4>
+<p>Healthy Hair Starts Here</p>
+<p>© 2026 HairCare Hub</p>
+
+    
+
+    
+        
+    
+
+    <div class="footer-links">
+        
+        <nav>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+        </nav>
+        
+        <nav>
+            <li class="nav-item"><a class="nav-link" href="delivery.html">Delivery</a></li>
+            </nav>
+           
+            
+                <nav>
+                    <li class="nav-item"><a class="nav-link" href="faq.html">FAQ</a></li>
+                </nav>
+
+        
+        <li class="nav-item"><a class="nav-link" href="privacy policy.html">Privacy Policy</a></li>
+    </div>
+
+    
+    
+
+    
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>

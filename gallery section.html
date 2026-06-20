@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<meta charset="UTF-8">
+<title>HairCare Hub - Equipment Gallery</title>
+<link rel="stylesheet" href="style.css">
+
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background: #f4f6f5;
+}
+
+/* HEADER */
+header{
+    background: white;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 3px solid #2e7d32;
+}
+
+header h1{
+    color: #2e7d32;
+    font-size: 30px;
+}
+
+header p{
+    color: #555;
+    margin-top: 5px;
+}
+
+footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* SECTION TITLE */
+.title{
+    text-align: center;
+    margin: 30px 0;
+    font-size: 24px;
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+/* GRID */
+.grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    padding: 30px;
+}
+
+/* CARD */
+.card{
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-6px);
+}
+
+/* IMAGE */
+.card img{
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+/* CONTENT */
+.content{
+    padding: 15px;
+}
+
+.content h2{
+    color: #2e7d32;
+    margin-bottom: 8px;
+    font-size: 20px;
+}
+
+.content p{
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+/* DETAILS BOX */
+.details{
+    background: #f0f0f0;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #555;
+    line-height: 1.6;
+}
+
+</style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow">
+
+  <a class="navbar-brand fw-bold text-success" href="index.html">
+    🌿 HairCare Hub
+  </a>
+
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+
+  <div class="collapse navbar-collapse" id="menu">
+
+    <ul class="navbar-nav ms-auto">
+
+      <li class="nav-item">
+        <a class="nav-link" href="index.html">Home</a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="about us.html">About Us</a>
+      </li>
+
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">
+          Categories
+        </a>
+
+        <ul class="dropdown-menu">
+          <li><a class="dropdown-item" href="treatments-Remedies.html">Treatments & Remedies</a></li>
+          <li><a class="dropdown-item" href="home equipments.html">Home Equipments</a></li>
+          <li><a class="dropdown-item" href="hair-care-products-equipments-uses.html">Hair Care Products & Equipments Uses</a></li>
+          <li><a class="dropdown-item" href="companies-equipments-comparisons.html.html">Companies Equipments & Comparasions</a></li>
+          <li><a class="dropdown-item" href="gallery section.html">Gallery Section</a></li>
+          <li><a class="dropdown-item" href="developments.html">Developments</a></li>
+        </ul>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="index.html#bestselling">Best Selling Products</a>
+      </li>
+
+      <li class="nav-item">
+        <a class="nav-link" href="index.html#customerreviews">Customer Reviews</a>
+      </li>
+
+    </ul>
+
+  </div>
+
+</nav>
+
+    
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+
+<div class="title">Common Hair Equipment with Proper Details</div>
+
+<div class="grid">
+
+    <!-- HAIR DRYER -->
+    <div class="card">
+        <img src="./assets/pic 38.jfif" height="300px" width="300px">
+        <div class="content">
+            <h2>Hair Dryer</h2>
+            <p>Electrical device used to dry wet hair quickly using airflow.</p>
+
+            <div class="details">
+                <b>Usage:</b> Dry wet hair after washing and assist in styling.<br>
+                <b>Features:</b> Hot/cool air settings, multiple speed control, nozzle attachment.<br>
+                <b>Safety:</b> Avoid direct contact with scalp and do not use on soaking wet hair.<br>
+                <b>Maintenance:</b> Clean air filter regularly and avoid overheating.
+            </div>
+        </div>
+    </div>
+
+    <!-- STRAIGHTENER -->
+    <div class="card">
+        <img src="./assets/pic 39.jfif" height="300px" width="300px">
+        <div class="content">
+            <h2>Hair Straightener</h2>
+            <p>Used to straighten curly or frizzy hair using heated plates.</p>
+
+            <div class="details">
+                <b>Usage:</b> Straighten hair for smooth and sleek styling.<br>
+                <b>Features:</b> Ceramic plates, adjustable heat, fast heating technology.<br>
+                <b>Safety:</b> Do not use on wet hair; always apply heat protectant.<br>
+                <b>Maintenance:</b> Clean plates after cooling and store in dry place.
+            </div>
+        </div>
+    </div>
+
+    <!-- CURLER -->
+    <div class="card">
+        <img src="./assets/pic 21.jfif" height="200px" width="200px">
+        <div class="content">
+            <h2>Hair Curler</h2>
+            <p>Device used to create curls, waves, and volume in hair.</p>
+
+            <div class="details">
+                <b>Usage:</b> Used for styling curls for parties or professional looks.<br>
+                <b>Features:</b> Heated barrel, temperature control, anti-slip handle.<br>
+                <b>Safety:</b> Avoid long contact with hair to prevent burns.<br>
+                <b>Maintenance:</b> Let it cool before storing and clean residue build-up.
+            </div>
+        </div>
+    </div>
+
+    <!-- CLIPPER -->
+    <div class="card">
+        <img src="./assets/pic 42.jfif" height="300px" width="200px">
+        <div class="content">
+            <h2>Hair Clipper</h2>
+            <p>Electric tool used for cutting and trimming hair efficiently.</p>
+
+            <div class="details">
+                <b>Usage:</b> Used for haircuts, fades, and beard trimming.<br>
+                <b>Features:</b> Sharp blades, multiple guard sizes, rechargeable battery.<br>
+                <b>Safety:</b> Clean blades before use to avoid infection.<br>
+                <b>Maintenance:</b> Oil blades regularly and charge properly.
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+<p>© 2026 HairCare Hub | Healthy Hair Starts Here</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+</html>
